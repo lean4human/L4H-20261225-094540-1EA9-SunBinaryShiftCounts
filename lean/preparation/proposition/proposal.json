@@ -1,0 +1,129 @@
+{
+  "clauses": [
+    {
+      "excerpt": "x,y,z are nonnegative integers",
+      "id": "domain",
+      "lean_fragment": "t : Nat × Nat × Nat × Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x,y,z",
+      "id": "order",
+      "lean_fragment": "let (x, y, z, w) := t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "w is 0 or 1",
+      "id": "shift",
+      "lean_fragment": "w = 0 ∨ w = 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x^4 + y^2 + (z^2 + 11*16^w)/60",
+      "id": "identity",
+      "lean_fragment": "60 * n = 60 * (x ^ 4 + y ^ 2) + z ^ 2 + 11 * 16 ^ w",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "size",
+      "lean_fragment": "ts.Nodup ∧ ts.length = v",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "complete",
+      "lean_fragment": "t ∈ ts ↔ sunPair n t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "offset",
+      "lean_fragment": "∀ i : Fin data.length, sunExact (i.val + 1) (data.get i)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "1,2,3,5,6,4,3,3,3,4,3,4,5,3,2,2,4,4,5,9,9,3,3,4,6,5,5,9,7,4,4,6,5,2,",
+      "id": "early",
+      "lean_fragment": "1,2,3,5,6,4,3,3,3,4,3,4,5,3,2,2,4,4,5,9,9,3,3,4,6,5,5,9,7,4,4,6,5,2,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "4,8,7,3,5,7,7,4,4,4,4,4,6,9,4,3,3,9,9,4,4,5,7,2,4,4,4,2,7,7,4,3,5,12,",
+      "id": "middle",
+      "lean_fragment": "4,8,7,3,5,7,7,4,4,4,4,4,6,9,4,3,3,9,9,4,4,5,7,2,4,4,4,2,7,7,4,3,5,12,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "7,3,1,6,6,4,5,8,3,1,4,5,6,3,8,14,13,6,5,5,6,6,9,8,6,3,4,8,6,6,5,12",
+      "id": "late",
+      "lean_fragment": "7,3,1,6,6,4,5,8,3,1,4,5,6,3,8,14,13,6,5,5,6,6,9,8,6,3,4,8,6,6,5,12",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-9d5df12881f64036298050d24b925e8cefc8e83d",
+  "reading": {
+    "en": {
+      "contribution": "Exact counts distinguish inputs with one representation from those with several.",
+      "credit": "Zhi-Wei Sun gave the counts and the conjectures. JeremyDevs formalized the counting rule. ToshikiShimizu supplied one witness per positive input through ten thousand. Smaran Reddy Damugatla reported a larger computational check of existence.",
+      "motivation": "The two shifts can produce different representations of the same integer.",
+      "statement": "For a positive integer $n$, let $r(n)$ count the ordered quadruples $(x,y,z,w)$ with $x,y,z$ nonnegative integers and $w\\in\\{0,1\\}$ satisfying\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\nFor $1\\le n\\le100$ the counts in order are as follows.\n\n$(r(1),\\ldots,r(10))=(1,2,3,5,6,4,3,3,3,4)$  \n$(r(11),\\ldots,r(20))=(3,4,5,3,2,2,4,4,5,9)$  \n$(r(21),\\ldots,r(30))=(9,3,3,4,6,5,5,9,7,4)$  \n$(r(31),\\ldots,r(40))=(4,6,5,2,4,8,7,3,5,7)$  \n$(r(41),\\ldots,r(50))=(7,4,4,4,4,4,6,9,4,3)$  \n$(r(51),\\ldots,r(60))=(3,9,9,4,4,5,7,2,4,4)$  \n$(r(61),\\ldots,r(70))=(4,2,7,7,4,3,5,12,7,3)$  \n$(r(71),\\ldots,r(80))=(1,6,6,4,5,8,3,1,4,5)$  \n$(r(81),\\ldots,r(90))=(6,3,8,14,13,6,5,5,6,6)$  \n$(r(91),\\ldots,r(100))=(9,8,6,3,4,8,6,6,5,12)$",
+      "title": "The first hundred counts for a fourth power and two squares with a choice of two shifts"
+    },
+    "zh": {
+      "contribution": "准确计数可以区分只有一种表示和有多种表示的下标。",
+      "credit": "孙智伟给出数表和猜想。JeremyDevs 写出计数的形式定义，ToshikiShimizu 为一万以内的每个正整数给出一组表示。Smaran Reddy Damugatla 报告了更大范围的存在性计算检验。",
+      "motivation": "两种常数项可能给出同一整数的不同表示。",
+      "statement": "对正整数 $n$，令 $r(n)$ 为满足下式的有序四元组 $(x,y,z,w)$ 的个数，其中 $x,y,z$ 为非负整数，$w\\in\\{0,1\\}$。\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\n当 $1\\le n\\le100$ 时，计数按下标递增依次为\n\n$(r(1),\\ldots,r(10))=(1,2,3,5,6,4,3,3,3,4)$  \n$(r(11),\\ldots,r(20))=(3,4,5,3,2,2,4,4,5,9)$  \n$(r(21),\\ldots,r(30))=(9,3,3,4,6,5,5,9,7,4)$  \n$(r(31),\\ldots,r(40))=(4,6,5,2,4,8,7,3,5,7)$  \n$(r(41),\\ldots,r(50))=(7,4,4,4,4,4,6,9,4,3)$  \n$(r(51),\\ldots,r(60))=(3,9,9,4,4,5,7,2,4,4)$  \n$(r(61),\\ldots,r(70))=(4,2,7,7,4,3,5,12,7,3)$  \n$(r(71),\\ldots,r(80))=(1,6,6,4,5,8,3,1,4,5)$  \n$(r(81),\\ldots,r(90))=(6,3,8,14,13,6,5,5,6,6)$  \n$(r(91),\\ldots,r(100))=(9,8,6,3,4,8,6,6,5,12)$",
+      "title": "四次幂与两个平方搭配两种常数项的前一百个表示数"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-094540-1EA9-SunBinaryShiftCounts",
+  "review_scope": {
+    "boundary_cases": "The first input is one and the last is one hundred, in accordance with the offset on line thirty.",
+    "correspondence": {
+      "conclusion": "The number of tuples at each input equals the indicated term.",
+      "correspondence": "Multiplication by the specified positive denominator enforces exact division. List membership is equivalent to admissibility. No tuple is repeated. The length gives the exact count. Add one to the list position to obtain the input.",
+      "definitions": "The input is positive. The first three coordinates are nonnegative integers. The last coordinate is zero or one. The tuples are ordered.",
+      "hypotheses": "The first hundred positive integers.",
+      "reviewer": "site-review-5RViqmocrvmP8Elf2WUyddLOdlfOB4_4cR-7WWK0cAs",
+      "scope": "The first input is one and the last is one hundred, in accordance with the offset on line thirty.",
+      "source_statement": "For a positive integer $n$, let $r(n)$ count the ordered quadruples $(x,y,z,w)$ with $x,y,z$ nonnegative integers and $w\\in\\{0,1\\}$ satisfying\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\nFor $1\\le n\\le100$ the counts in order are as follows.\n\n$(r(1),\\ldots,r(10))=(1,2,3,5,6,4,3,3,3,4)$  \n$(r(11),\\ldots,r(20))=(3,4,5,3,2,2,4,4,5,9)$  \n$(r(21),\\ldots,r(30))=(9,3,3,4,6,5,5,9,7,4)$  \n$(r(31),\\ldots,r(40))=(4,6,5,2,4,8,7,3,5,7)$  \n$(r(41),\\ldots,r(50))=(7,4,4,4,4,4,6,9,4,3)$  \n$(r(51),\\ldots,r(60))=(3,9,9,4,4,5,7,2,4,4)$  \n$(r(61),\\ldots,r(70))=(4,2,7,7,4,3,5,12,7,3)$  \n$(r(71),\\ldots,r(80))=(1,6,6,4,5,8,3,1,4,5)$  \n$(r(81),\\ldots,r(90))=(6,3,8,14,13,6,5,5,6,6)$  \n$(r(91),\\ldots,r(100))=(9,8,6,3,4,8,6,6,5,12)$"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The input is positive. The first three coordinates are nonnegative integers. The last coordinate is zero or one. The tuples are ordered.",
+    "nonvacuity": "At the first input the first two coordinates and the exponent are zero and the third coordinate is seven. The count is one.",
+    "preparer": "site-publication-9d5df12881f64036298050d24b925e8cefc8e83d",
+    "reviewer": "site-review-5RViqmocrvmP8Elf2WUyddLOdlfOB4_4cR-7WWK0cAs",
+    "source_sha256": "d0db7601457fd4a8d3fa0d0e393c7f8d1ea1b349143134d3d48694583424044c",
+    "target_digest": "b2b5be879a263937b207be4172c7fa2351c31335d133db3cfcec597d58ddc784"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, lines two through five, first hundred counts with offset one on line thirty.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun gave the counts and the conjectures. JeremyDevs formalized the counting rule. ToshikiShimizu supplied one witness per positive input through ten thousand. Smaran Reddy Damugatla reported a larger computational check of existence.",
+    "revision": "9d5df12881f64036298050d24b925e8cefc8e83d",
+    "sha256": "d0db7601457fd4a8d3fa0d0e393c7f8d1ea1b349143134d3d48694583424044c"
+  },
+  "source_digest": "d0db7601457fd4a8d3fa0d0e393c7f8d1ea1b349143134d3d48694583424044c",
+  "sources": {
+    "README.md": {
+      "sha256": "d0db7601457fd4a8d3fa0d0e393c7f8d1ea1b349143134d3d48694583424044c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef sunPair (n : Nat) (t : Nat × Nat × Nat × Nat) : Prop :=\n  let (x, y, z, w) := t\n  (w = 0 ∨ w = 1) ∧ 60 * n = 60 * (x ^ 4 + y ^ 2) + z ^ 2 + 11 * 16 ^ w\n\ndef sunExact (n v : Nat) : Prop :=\n  ∃ ts : List (Nat × Nat × Nat × Nat), ts.Nodup ∧ ts.length = v ∧\n    ∀ t : Nat × Nat × Nat × Nat, t ∈ ts ↔ sunPair n t\n\ndef wishpool_target_prop : Prop :=\n  let data : List Nat :=\n    [1,2,3,5,6,4,3,3,3,4,3,4,5,3,2,2,4,4,5,9,9,3,3,4,6,5,5,9,7,4,4,6,5,2,\n     4,8,7,3,5,7,7,4,4,4,4,4,6,9,4,3,3,9,9,4,4,5,7,2,4,4,4,2,7,7,4,3,5,12,\n     7,3,1,6,6,4,5,8,3,1,4,5,6,3,8,14,13,6,5,5,6,6,9,8,6,3,4,8,6,6,5,12]\n  ∀ i : Fin data.length, sunExact (i.val + 1) (data.get i)\n",
+    "state": "preparing",
+    "target_digest": "b2b5be879a263937b207be4172c7fa2351c31335d133db3cfcec597d58ddc784"
+  },
+  "target_id": "proposition"
+}

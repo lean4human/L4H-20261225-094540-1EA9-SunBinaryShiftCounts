@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "domain",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "Natural coordinates retain zero, and the input guard is separate from the witness domain.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Natural coordinates retain zero, and the input guard is separate from the witness domain.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. Natural coordinates retain zero, and the input guard is separate from the witness domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "order",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "The nested natural product is destructured into x, y, z and the exponent w in precisely the source order.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The nested natural product is destructured into x, y, z and the exponent w in precisely the source order.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. The nested natural product is destructured into x, y, z and the exponent w in precisely the source order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "shift",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "The exponent has exactly the two listed values, giving shifts eleven and one hundred seventy-six.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The exponent has exactly the two listed values, giving shifts eleven and one hundred seventy-six.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. The exponent has exactly the two listed values, giving shifts eleven and one hundred seventy-six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "identity",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "size",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "Nodup makes the length an exact count of distinct ordered tuples.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Nodup makes the length an exact count of distinct ordered tuples.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. Nodup makes the length an exact count of distinct ordered tuples.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "complete",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "The membership equivalence both excludes inadmissible entries and includes every admissible entry.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The membership equivalence both excludes inadmissible entries and includes every admissible entry.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. The membership equivalence both excludes inadmissible entries and includes every admissible entry.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "offset",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "The zero-based finite index is increased by one to recover the positive source offset.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The zero-based finite index is increased by one to recover the positive source offset.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. The zero-based finite index is increased by one to recover the positive source offset.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "early",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "The first published block maps to the first thirty-four entries of the finite list.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The first published block maps to the first thirty-four entries of the finite list.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. The first published block maps to the first thirty-four entries of the finite list.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "middle",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "The middle published block contributes the next thirty-four entries in order.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The middle published block contributes the next thirty-four entries in order.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. The middle published block contributes the next thirty-four entries in order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The direct kernel audit proves the first and last counts are one and twelve respectively.",
+      "clause": "late",
+      "conclusion": "The exact count is the length of a duplicate-free list of all admissible ordered tuples.",
+      "definitions": "The final published block contributes the remaining thirty-two entries.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The final published block contributes the remaining thirty-two entries.",
+      "hypotheses": "The tuple must use one of the two exponent values and the input count is measured at positive indices.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "The index runs over one hundred positive inputs with a finite index increased by one.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines two through five and the source offset. The final published block contributes the remaining thirty-two entries.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5214f1cdfc402f916523408c6e891aabd65869c6e7fa6ef92ce7a01f7f07277f",
+  "repository": "lean4human/L4H-20261225-094540-1EA9-SunBinaryShiftCounts",
+  "reviewer_operation": "site-review-5RViqmocrvmP8Elf2WUyddLOdlfOB4_4cR-7WWK0cAs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete clause set against lines two through five and the source offset of the pinned author edition and both translations. The index runs over one hundred positive inputs with a finite index increased by one. The exact count is the length of a duplicate-free list of all admissible ordered tuples. The direct kernel audit proves the first and last counts are one and twelve respectively.",
+  "source_digest": "d0db7601457fd4a8d3fa0d0e393c7f8d1ea1b349143134d3d48694583424044c",
+  "target_id": "proposition"
+}
