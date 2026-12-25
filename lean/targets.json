@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-094540-1EA9-SunBinaryShiftCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b2b5be879a263937b207be4172c7fa2351c31335d133db3cfcec597d58ddc784",
+      "source": {
+        "revision": "9d5df12881f64036298050d24b925e8cefc8e83d",
+        "path": "README.md",
+        "sha256": "d0db7601457fd4a8d3fa0d0e393c7f8d1ea1b349143134d3d48694583424044c",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, lines two through five, first hundred counts with offset one on line thirty.",
+        "prior_credit": "Zhi-Wei Sun gave the counts and the conjectures. JeremyDevs formalized the counting rule. ToshikiShimizu supplied one witness per positive input through ten thousand. Smaran Reddy Damugatla reported a larger computational check of existence."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $r(n)$ count the ordered quadruples $(x,y,z,w)$ with $x,y,z$ nonnegative integers and $w\\in\\{0,1\\}$ satisfying\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\nFor $1\\le n\\le100$ the counts in order are as follows.\n\n$(r(1),\\ldots,r(10))=(1,2,3,5,6,4,3,3,3,4)$  \n$(r(11),\\ldots,r(20))=(3,4,5,3,2,2,4,4,5,9)$  \n$(r(21),\\ldots,r(30))=(9,3,3,4,6,5,5,9,7,4)$  \n$(r(31),\\ldots,r(40))=(4,6,5,2,4,8,7,3,5,7)$  \n$(r(41),\\ldots,r(50))=(7,4,4,4,4,4,6,9,4,3)$  \n$(r(51),\\ldots,r(60))=(3,9,9,4,4,5,7,2,4,4)$  \n$(r(61),\\ldots,r(70))=(4,2,7,7,4,3,5,12,7,3)$  \n$(r(71),\\ldots,r(80))=(1,6,6,4,5,8,3,1,4,5)$  \n$(r(81),\\ldots,r(90))=(6,3,8,14,13,6,5,5,6,6)$  \n$(r(91),\\ldots,r(100))=(9,8,6,3,4,8,6,6,5,12)$",
+          "title": "The first hundred counts for a fourth power and two squares with a choice of two shifts",
+          "value": "Exact counts distinguish inputs with one representation from those with several."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，令 $r(n)$ 为满足下式的有序四元组 $(x,y,z,w)$ 的个数，其中 $x,y,z$ 为非负整数，$w\\in\\{0,1\\}$。\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\n当 $1\\le n\\le100$ 时，计数按下标递增依次为\n\n$(r(1),\\ldots,r(10))=(1,2,3,5,6,4,3,3,3,4)$  \n$(r(11),\\ldots,r(20))=(3,4,5,3,2,2,4,4,5,9)$  \n$(r(21),\\ldots,r(30))=(9,3,3,4,6,5,5,9,7,4)$  \n$(r(31),\\ldots,r(40))=(4,6,5,2,4,8,7,3,5,7)$  \n$(r(41),\\ldots,r(50))=(7,4,4,4,4,4,6,9,4,3)$  \n$(r(51),\\ldots,r(60))=(3,9,9,4,4,5,7,2,4,4)$  \n$(r(61),\\ldots,r(70))=(4,2,7,7,4,3,5,12,7,3)$  \n$(r(71),\\ldots,r(80))=(1,6,6,4,5,8,3,1,4,5)$  \n$(r(81),\\ldots,r(90))=(6,3,8,14,13,6,5,5,6,6)$  \n$(r(91),\\ldots,r(100))=(9,8,6,3,4,8,6,6,5,12)$",
+          "title": "四次幂与两个平方搭配两种常数项的前一百个表示数",
+          "value": "准确计数可以区分只有一种表示和有多种表示的下标。"
+        }
+      }
+    }
+  }
 }
